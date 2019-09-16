@@ -139,9 +139,9 @@ Screenshot |
 
 
 ### <br>Test Result
-* [mysql] (https://github.com/thjeong917/SW_studio2/blob/master/Performance_report/Performance%20Test%20Report.pdf)
-* [arcus] (https://github.com/thjeong917/SW_studio2/blob/master/Performance_report/Performance%20Test%20Report_arcus.pdf)
-* [nbase-arc] (https://github.com/thjeong917/SW_studio2/blob/master/Performance_report/Performance%20Test%20Report_nbase.pdf)
+* [mysql](https://github.com/thjeong917/SW_studio2/blob/master/Performance_report/Performance%20Test%20Report.pdf)
+* [arcus](https://github.com/thjeong917/SW_studio2/blob/master/Performance_report/Performance%20Test%20Report_arcus.pdf)
+* [nbase-arc](https://github.com/thjeong917/SW_studio2/blob/master/Performance_report/Performance%20Test%20Report_nbase.pdf)
 
 
 

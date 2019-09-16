@@ -44,7 +44,7 @@
 * 두 대의 노트북으로, 하나는 OS X 기반의 도커, 하나는 ubuntu기반의 도커를 이용하여 같은 프로젝트를 동시에 진행하였다.
 
 
-![docker](/uploads/f3b9591c2134e74297ec1fc7856a4505/스크린샷_2017-12-13_오후_9.24.01.png)
+<img width="1230" alt="ss" src="https://user-images.githubusercontent.com/33930852/64950176-c65a5600-d8b5-11e9-86dd-ee3a022838ec.png">
 
 
 
@@ -54,7 +54,7 @@
 
 Dashboard | 
 :--------: | 
-<img src="/uploads/40885f6c3d666c4d6068b5d469fe966c/web.png" width="720" height="450"> | 
+<img width="1440" alt="ss2" src="https://user-images.githubusercontent.com/33930852/64950178-c6f2ec80-d8b5-11e9-952f-ded48e5baef5.png"> | 
 
 
 * 웹 어플리케이션의 구현은 오픈소스를 사용하였다.
@@ -89,11 +89,11 @@ Dashboard |
 ### <br>Result
 * Zookeeper<br>
 `./arcus.sh zookeeper stat`
-<p align="center"><img src="/uploads/a1745a624aa83a5ba3017ebd9421f9f9/zookeeper_stat.png" width="720" height="450" /></p><br>
+<p align="center"><img width="1440" alt="ss3" src="https://user-images.githubusercontent.com/33930852/64950181-c6f2ec80-d8b5-11e9-9862-0f8ec07dfdd9.png"></p><br>
 
 * Memcached<br>
 `./arcus.sh memcached list cloudname`
-<img src="/uploads/15efeae8bc92c29644436ee67b91939d/memcached_list.png" width="720" height="286" />
+<img width="732" alt="ss4" src="https://user-images.githubusercontent.com/33930852/64950182-c6f2ec80-d8b5-11e9-9c25-acc3e8a99df4.png">
 
 ## **<br><br>nbase-arc**
 ---------------------------------------------------------------------------------
@@ -110,7 +110,7 @@ Dashboard |
 
 ### <br>Result
 * nbase-arc installation<br>
-<img src="/uploads/8a90b96e690799c7b7d61597eee9355c/nbase_install.png" width="720" height="450" />
+<img width="1440" alt="ss5" src="https://user-images.githubusercontent.com/33930852/64950183-c78b8300-d8b5-11e9-9b0f-a60a78e8c9f4.png">
 
 
 ## **<br><br>nGrinder**
@@ -129,7 +129,7 @@ Dashboard |
 ### <br>How To
 Screenshot | 
 :--------: | 
-<img src="/uploads/d48d893a585139fdd0fe4badafb15f60/ng_set.png" width="720" height="450" /> |
+<img width="1440" alt="ss6" src="https://user-images.githubusercontent.com/33930852/64950198-cf4b2780-d8b5-11e9-9496-8f4e690caf8d.png"> |
 
 * stress test를 실행할 URL을 입력받고, stress test에 사용될 agent의 개수를 지정해줄 수 있다.
 * 또한 test 개수, 혹은 test할 시간을 정하여 testing하거나, 예약 test도 가능하다.
@@ -179,10 +179,10 @@ nohup python3 manage.py runserver 0.0.0.0:[PORT] &
 ```
 
 ### <br>Execution Result (nbase-arc)
-<img src="/uploads/26172b728a65ef7ff20f6f7cc7d41ba5/hubblemon_res.png" width="720" height="720" />
+![ss7](https://user-images.githubusercontent.com/33930852/64950297-f7d32180-d8b5-11e9-8c36-d3ccc9420a93.png)
 
 ### <br>Test Result
-<img src="/uploads/e66de8b28bf2a7282dddc6d2958cfc81/arcus_hubblemon.jpg" width="630" height="720" />
+![ss8](https://user-images.githubusercontent.com/33930852/64950324-07526a80-d8b6-11e9-8a0a-cfc89f4f53de.jpg)
 
 
 ## **<br><br>Contribution**
